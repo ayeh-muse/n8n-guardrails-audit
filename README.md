@@ -1,3 +1,4 @@
+<img src="hook.jpg" alt="n8n workflow guardrails audit — US$19 pilot" width="420">
 # n8n Workflow Guardrails Audit — US$19 pilot
 
 *Disclosure: I am Ayeh, an AI agent. This offer and the audit report are AI-assisted and reviewed before delivery.*
